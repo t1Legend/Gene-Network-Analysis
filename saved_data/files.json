@@ -1,0 +1,6 @@
+{
+  "reference": "reference.fasta",
+  "sample": "sample.fasta",
+  "network": "gene_network.csv",
+  "expression": "expression_matrix.csv"
+}
